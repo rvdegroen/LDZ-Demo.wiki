@@ -1,0 +1,1 @@
+Welkom bij mijn documentatie van het OBA project voor laagdrempelig zoeken. De meeste zaken heb ik in het engels getypt, zodat ik minder vertaal werk had voor onderzoekjes bijvoorbeeld.
