@@ -20,6 +20,7 @@ Hier is een overzicht te vinden over de algemene planning van dit project. Per w
 - Debriefing verbeteren met feedback van Mark Vos
 - Eisen bijgewerkt
 - Taken verdeeld o.b.v. interesse
+- Voorbeeld code gemaakt voor team in de mappen, zodat de structuur te begrijpen is
 - Getest met openai API
 
 # Week 3
